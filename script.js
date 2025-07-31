@@ -1,0 +1,1 @@
+async function buscar(){let t=document.getElementById('titulo').value;let r=await fetch(`https://www.omdbapi.com/?apikey=564727fa&t=${t}`);let d=await r.json();document.getElementById('resultado').innerHTML=`<h2>${d.Title}</h2><img src='${d.Poster}'><p>${d.Plot}</p>`}
